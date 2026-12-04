@@ -19,3 +19,5 @@ En ocho manzanas se relevaron **223 viviendas y 23 comercios o galpones**. Para 
 | ¿Qué decisión respalda cada recomendación? | [Fuentes y normas por sección](docs/referencias.md) |
 
 **Método y alcance.** El trabajo combina relevamiento visual, planos de cobertura, dimensionamiento por escenarios y cálculo de pérdidas por rama. MATLAB se utilizó para representar los niveles calculados (TP, pp. 56–57). La infraestructura observada pertenece al relevamiento; el nuevo trazado, los equipos y los niveles de potencia corresponden a la propuesta académica. El presupuesto documenta cálculos, sin atribuirles carácter de medición o simulación de campo.
+
+[Ver el trabajo en Engineering Portfolio](https://nicolasfontana-creator.github.io/engineering-portfolio/proyectos/ftth-gpon/)

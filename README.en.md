@@ -17,3 +17,5 @@ The design uses a TP-Link DS-P7001-08 OLT, C+ optical modules and XC220-G3v V2 s
 - [Bidirectional optical power budget and arithmetic checks](docs/presupuesto-optico.md)
 - [Underground routes, chambers and service drops](docs/infraestructura-subterranea.md)
 - [Project sources and standards by design decision](docs/referencias.md)
+
+[View the project in Engineering Portfolio](https://nicolasfontana-creator.github.io/engineering-portfolio/en/projects/ftth-gpon/)
